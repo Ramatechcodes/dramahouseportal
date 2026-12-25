@@ -78,3 +78,4 @@ Create the `public/images` folder if it does not exist. Use images you own or ha
 - Do not collect sensitive information you do not need. Publish a proper privacy notice and obtain guardian consent for under-18 applicants.
 - Have the manager verify the biography, movie credits, awards, contact information, fees and apprenticeship terms before publishing.
 - Booking conflict checking currently blocks another confirmed booking on the same calendar date. It is a simple daily conflict rule, not a multi-hour calendar engine.
+"# dramahouseportal" 
