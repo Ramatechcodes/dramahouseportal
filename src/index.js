@@ -563,6 +563,11 @@ export default {
           { status: 410 }
         );
       }
+      if (url.pathname === "/") {
+  return env.ASSETS.fetch(
+    new Request(new URL("/index.html", request.url), request)
+  );
+}
 
       if (url.pathname === "/admin" || url.pathname === "/admin/") {
         return env.ASSETS.fetch(
